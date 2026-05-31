@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday!</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f2;
+            padding-top: 100px;
+        }
+        h1 {
+            color: #ff4081;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎉 Happy Birthday Aliya! 🎂</h1>
+    <p>Wishing you happiness, success, and lots of smiles today and always.</p>
+</body>
+</html>
